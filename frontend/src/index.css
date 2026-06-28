@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --gov-navy: #1B2A4A;
+  --gov-blue: #2C5282;
+  --gov-gold: #C8A951;
+  --gov-gold-light: #F5EDD5;
+  --gov-bg: #F0F2F5;
+  --gov-border: #D1D9E0;
+  --gov-text: #1A202C;
+  --gov-muted: #64748B;
+  --gov-surface: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--gov-bg);
+  color: var(--gov-text);
+  font-size: 13px;
+}
+
+/* Scrollbar institucional */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--gov-bg); }
+::-webkit-scrollbar-thumb { background: var(--gov-border); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--gov-muted); }
